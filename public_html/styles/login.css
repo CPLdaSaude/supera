@@ -1,0 +1,272 @@
+/* ============================================================
+   ÁREA RESTRITA — LOGIN
+   ============================================================ */
+
+.page-login {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #fff 0%, #F6FBFD 58%, rgba(35,187,231,.14) 100%);
+}
+
+.login-topbar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 32px;
+}
+
+.login-topbar img {
+  height: 48px;
+  width: auto;
+}
+
+.login-center {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 20px 48px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 48px 40px 40px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-1);
+}
+
+.login-card h1 {
+  margin-bottom: 6px;
+  font-size: clamp(20px, 3vw, 26px);
+}
+
+.login-card .subtitle {
+  margin-bottom: 32px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.login-panel {
+  display: none;
+}
+
+.login-panel.active {
+  display: block;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.field-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.btn-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--brand-petrol);
+  font-family: var(--ff);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.btn-link:hover {
+  color: var(--brand-primary);
+}
+
+.login-actions-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.separator {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 20px 0;
+  color: var(--text-tertiary);
+  font-size: 12px;
+}
+
+.separator::before,
+.separator::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.btn-google {
+  width: 100%;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--r-pill);
+  background: #fff;
+  color: var(--text-primary);
+  font-family: var(--ff);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-google:hover {
+  background: var(--surface);
+  border-color: rgba(35,187,231,.42);
+}
+
+.btn-google svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.redir-banner,
+.login-error,
+.status-banner {
+  padding: 14px 18px;
+  border-radius: var(--r-md);
+  font-size: 13px;
+}
+
+.redir-banner {
+  margin-bottom: 24px;
+}
+
+.login-error {
+  display: none;
+  margin-bottom: 16px;
+}
+
+.login-error.visible {
+  display: block;
+}
+
+.login-error .error-links {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.redir-banner.error,
+.login-error,
+.status-banner.error {
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #991b1b;
+}
+
+.redir-banner.success,
+.status-banner.success {
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  color: #166534;
+}
+
+.btn-full {
+  width: 100%;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 20px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-secondary);
+  font-family: var(--ff);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-back:hover {
+  color: var(--brand-petrol);
+}
+
+.pw-wrap {
+  position: relative;
+}
+
+.pw-wrap input {
+  padding-right: 44px;
+}
+
+.pw-toggle {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  border: 0;
+  background: none;
+  color: var(--text-tertiary);
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.pw-toggle:hover {
+  color: var(--brand-petrol);
+}
+
+.suporte-info {
+  margin-top: 12px;
+  color: var(--text-tertiary);
+  font-size: 12px;
+  text-align: center;
+}
+
+.textarea-resizable {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.button-compact {
+  padding: 10px 18px;
+  font-size: 13px;
+}
+
+.is-hidden {
+  display: none !important;
+}
+
+body.page-login {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(
+    135deg,
+    #fff 0%,
+    #F6FBFD 58%,
+    rgba(35, 187, 231, .14) 100%
+  );
+}

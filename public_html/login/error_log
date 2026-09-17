@@ -1,0 +1,86 @@
+[11-Jul-2026 12:53:04 America/Sao_Paulo] === INICIANDO PROCESSAR-CONFIRMACAO ===
+[11-Jul-2026 12:53:04 America/Sao_Paulo] POST data: {"adesao_id":"42","acao":"confirmar_e_enviar"}
+[11-Jul-2026 12:53:06 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "TCPDF" not found in /home/u345492777/domains/polodasauderp.com.br/public_html/login/lib/GeradorPDFTermoAdesao.php:25
+Stack trace:
+#0 /home/u345492777/domains/polodasauderp.com.br/public_html/login/modulos/conferencia/api/processar-confirmacao.php(154): GeradorPDFTermoAdesao->gerar()
+#1 {main}
+  thrown in /home/u345492777/domains/polodasauderp.com.br/public_html/login/lib/GeradorPDFTermoAdesao.php on line 25
+[11-Jul-2026 12:58:32 America/Sao_Paulo] === INICIANDO PROCESSAR-CONFIRMACAO ===
+[11-Jul-2026 12:58:32 America/Sao_Paulo] POST data: {"adesao_id":"42","acao":"confirmar_e_enviar"}
+[11-Jul-2026 12:58:32 America/Sao_Paulo] DEBUG: Inicializando GoogleDocsTermoAdesao
+[11-Jul-2026 12:58:32 America/Sao_Paulo] DEBUG: Lendo documento do Google Docs
+[11-Jul-2026 12:58:33 America/Sao_Paulo] DEBUG: Documento lido com sucesso, tamanho: 6103
+[11-Jul-2026 12:58:33 America/Sao_Paulo] DEBUG: Substituindo variáveis
+[11-Jul-2026 12:58:33 America/Sao_Paulo] DEBUG: Gerando HTML
+[11-Jul-2026 12:58:33 America/Sao_Paulo] DEBUG: Gerando PDF
+[11-Jul-2026 12:58:33 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "TCPDF" not found in /home/u345492777/domains/polodasauderp.com.br/public_html/login/lib/GeradorPDFTermoAdesao.php:25
+Stack trace:
+#0 /home/u345492777/domains/polodasauderp.com.br/public_html/login/modulos/conferencia/api/processar-confirmacao.php(169): GeradorPDFTermoAdesao->gerar()
+#1 {main}
+  thrown in /home/u345492777/domains/polodasauderp.com.br/public_html/login/lib/GeradorPDFTermoAdesao.php on line 25
+[11-Jul-2026 13:13:07 America/Sao_Paulo] === INICIANDO PROCESSAR-CONFIRMACAO ===
+[11-Jul-2026 13:13:07 America/Sao_Paulo] POST data: {"adesao_id":"41","acao":"confirmar_e_enviar"}
+[11-Jul-2026 13:13:07 America/Sao_Paulo] DEBUG: Inicializando GoogleDocsTermoAdesao
+[11-Jul-2026 13:13:07 America/Sao_Paulo] DEBUG: Lendo documento do Google Docs
+[11-Jul-2026 13:13:08 America/Sao_Paulo] DEBUG: Documento lido com sucesso, tamanho: 6103
+[11-Jul-2026 13:13:08 America/Sao_Paulo] DEBUG: Substituindo variáveis
+[11-Jul-2026 13:13:08 America/Sao_Paulo] DEBUG: Gerando HTML
+[11-Jul-2026 13:13:08 America/Sao_Paulo] DEBUG: Gerando PDF
+[11-Jul-2026 13:13:08 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "TCPDF" not found in /home/u345492777/domains/polodasauderp.com.br/public_html/login/lib/GeradorPDFTermoAdesao.php:37
+Stack trace:
+#0 /home/u345492777/domains/polodasauderp.com.br/public_html/login/modulos/conferencia/api/processar-confirmacao.php(169): GeradorPDFTermoAdesao->gerar()
+#1 {main}
+  thrown in /home/u345492777/domains/polodasauderp.com.br/public_html/login/lib/GeradorPDFTermoAdesao.php on line 37
+[11-Jul-2026 13:25:41 America/Sao_Paulo] === INICIANDO PROCESSAR-CONFIRMACAO ===
+[11-Jul-2026 13:25:41 America/Sao_Paulo] POST data: {"adesao_id":"42","acao":"confirmar_e_enviar"}
+[11-Jul-2026 13:25:41 America/Sao_Paulo] DEBUG: Inicializando GoogleDocsTermoAdesao
+[11-Jul-2026 13:25:41 America/Sao_Paulo] DEBUG: Lendo documento do Google Docs
+[11-Jul-2026 13:25:42 America/Sao_Paulo] DEBUG: Documento lido com sucesso, tamanho: 6103
+[11-Jul-2026 13:25:42 America/Sao_Paulo] DEBUG: Substituindo variáveis
+[11-Jul-2026 13:25:42 America/Sao_Paulo] DEBUG: Gerando HTML
+[11-Jul-2026 13:25:42 America/Sao_Paulo] DEBUG: Gerando PDF
+[11-Jul-2026 13:25:42 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Com\Tecnick\Pdf\Tcpdf" not found in /home/u345492777/domains/polodasauderp.com.br/public_html/vendor/tecnickcom/tcpdf/tcpdf.php:8437
+Stack trace:
+#0 /home/u345492777/domains/polodasauderp.com.br/public_html/login/lib/GeradorPDFTermoAdesao.php(28): require_once()
+#1 /home/u345492777/domains/polodasauderp.com.br/public_html/login/modulos/conferencia/api/processar-confirmacao.php(169): GeradorPDFTermoAdesao->gerar()
+#2 {main}
+  thrown in /home/u345492777/domains/polodasauderp.com.br/public_html/vendor/tecnickcom/tcpdf/tcpdf.php on line 8437
+[11-Jul-2026 13:28:02 America/Sao_Paulo] === INICIANDO PROCESSAR-CONFIRMACAO ===
+[11-Jul-2026 13:28:02 America/Sao_Paulo] POST data: {"adesao_id":"42","acao":"confirmar_e_enviar"}
+[11-Jul-2026 13:28:02 America/Sao_Paulo] DEBUG: Inicializando GoogleDocsTermoAdesao
+[11-Jul-2026 13:28:02 America/Sao_Paulo] DEBUG: Lendo documento do Google Docs
+[11-Jul-2026 13:28:02 America/Sao_Paulo] DEBUG: Documento lido com sucesso, tamanho: 6103
+[11-Jul-2026 13:28:02 America/Sao_Paulo] DEBUG: Substituindo variáveis
+[11-Jul-2026 13:28:02 America/Sao_Paulo] DEBUG: Gerando HTML
+[11-Jul-2026 13:28:02 America/Sao_Paulo] DEBUG: Gerando PDF
+[11-Jul-2026 13:28:02 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Com\Tecnick\Pdf\Tcpdf" not found in /home/u345492777/domains/polodasauderp.com.br/public_html/vendor/tecnickcom/tcpdf/tcpdf.php:8437
+Stack trace:
+#0 /home/u345492777/domains/polodasauderp.com.br/public_html/login/lib/GeradorPDFTermoAdesao.php(28): require_once()
+#1 /home/u345492777/domains/polodasauderp.com.br/public_html/login/modulos/conferencia/api/processar-confirmacao.php(169): GeradorPDFTermoAdesao->gerar()
+#2 {main}
+  thrown in /home/u345492777/domains/polodasauderp.com.br/public_html/vendor/tecnickcom/tcpdf/tcpdf.php on line 8437
+[11-Jul-2026 13:59:25 America/Sao_Paulo] === INICIANDO PROCESSAR-CONFIRMACAO ===
+[11-Jul-2026 13:59:25 America/Sao_Paulo] POST data: {"adesao_id":"43","acao":"confirmar_e_enviar"}
+[11-Jul-2026 13:59:25 America/Sao_Paulo] DEBUG: Inicializando GoogleDocsTermoAdesao
+[11-Jul-2026 13:59:25 America/Sao_Paulo] DEBUG: Lendo documento do Google Docs
+[11-Jul-2026 13:59:26 America/Sao_Paulo] DEBUG: Documento lido com sucesso, tamanho: 6103
+[11-Jul-2026 13:59:26 America/Sao_Paulo] DEBUG: Substituindo variáveis
+[11-Jul-2026 13:59:26 America/Sao_Paulo] DEBUG: Gerando HTML
+[11-Jul-2026 13:59:26 America/Sao_Paulo] DEBUG: Gerando PDF
+[11-Jul-2026 13:59:26 America/Sao_Paulo] DEBUG: PDF gerado: teste_com_inclusao_resultado_zero_Termo_Adesao.pdf
+[11-Jul-2026 13:59:26 America/Sao_Paulo] DEBUG: Enviando email para: fredfilhopva@gmail.com
+[11-Jul-2026 13:59:26 America/Sao_Paulo] ERRO CAPTURADO: Erro ao enviar email: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+[11-Jul-2026 13:59:26 America/Sao_Paulo] TRACE: #0 {main}
+[11-Jul-2026 14:34:33 America/Sao_Paulo] === INICIANDO PROCESSAR-CONFIRMACAO ===
+[11-Jul-2026 14:34:33 America/Sao_Paulo] POST data: {"adesao_id":"43","acao":"confirmar_e_enviar"}
+[11-Jul-2026 14:34:33 America/Sao_Paulo] DEBUG: Inicializando GoogleDocsTermoAdesao
+[11-Jul-2026 14:34:33 America/Sao_Paulo] DEBUG: Lendo documento do Google Docs
+[11-Jul-2026 14:34:34 America/Sao_Paulo] DEBUG: Documento lido com sucesso, tamanho: 6103
+[11-Jul-2026 14:34:34 America/Sao_Paulo] DEBUG: Substituindo variáveis
+[11-Jul-2026 14:34:34 America/Sao_Paulo] DEBUG: Gerando HTML
+[11-Jul-2026 14:34:34 America/Sao_Paulo] DEBUG: Gerando PDF
+[11-Jul-2026 14:34:34 America/Sao_Paulo] DEBUG: PDF gerado: teste_com_inclusao_resultado_zero_Termo_Adesao.pdf
+[11-Jul-2026 14:34:34 America/Sao_Paulo] DEBUG: Enviando email para: fredfilhopva@gmail.com
+[11-Jul-2026 14:34:35 America/Sao_Paulo] DEBUG: Email enviado com sucesso
+[11-Jul-2026 14:34:35 America/Sao_Paulo] DEBUG: Banco de dados atualizado
+[11-Jul-2026 14:34:35 America/Sao_Paulo] DEBUG: Auditoria registrada - SUCESSO!

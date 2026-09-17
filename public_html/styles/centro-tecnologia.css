@@ -1,0 +1,381 @@
+/* ============================================================
+   MÓDULO: CENTRO-TECNOLOGIA
+   CSS extraído sem alteração visual dos arquivos PHP.
+   ============================================================ */
+
+/* Fonte: login/modulos/centro_tecnologia/cancelar_servico.php */
+body{min-height:100vh;background:#F6FBFD;font-family:Inter,sans-serif}.dash-topbar{background:#fff;border-bottom:1px solid var(--border);padding:0 32px;height:68px;display:flex;align-items:center;justify-content:space-between}.dash-topbar img{height:40px}.container{padding:32px;max-width:600px;margin:auto}.card{background:#fff;border:1px solid var(--border);border-radius:8px;padding:24px}.info-box{background:#fff7ed;border-left:4px solid #ea580c;padding:12px 16px;margin-bottom:16px}.form-group{margin:16px 0}.form-group label{display:block;font-weight:600;margin-bottom:6px}.form-group textarea{width:100%;min-height:120px;padding:10px;border:1px solid var(--border);border-radius:4px;box-sizing:border-box}.btn{padding:10px 20px;border:0;border-radius:4px;font-weight:600;text-decoration:none;cursor:pointer;display:inline-block}.btn-secondary{background:#f0f0f0;color:var(--text-primary)}.btn-danger{background:#c62828;color:#fff}.footer{display:flex;justify-content:flex-end;gap:8px}.msg{padding:12px 16px;background:#ffebee;color:#c62828;border:1px solid #ffcdd2;margin-bottom:16px;border-radius:4px}
+
+/* Fonte: login/modulos/centro_tecnologia/editar_servico.php */
+body{min-height:100vh;display:flex;flex-direction:column;background:#F6FBFD}.dash-topbar{background:#fff;border-bottom:1px solid var(--border);padding:0 32px;height:68px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100}.dash-topbar img{height:40px;width:auto}.topbar-right{display:flex;align-items:center;gap:12px}.container{flex:1;padding:32px;max-width:600px;margin:0 auto;width:100%}h1{font-size:28px;font-weight:700;color:var(--text-primary);margin-bottom:24px}.form-card{background:#fff;border:1px solid var(--border);border-radius:8px;padding:24px}.form-group{margin-bottom:16px}.form-group label{display:block;margin-bottom:6px;font-weight:600;color:var(--text-primary);font-size:14px}.form-group input,.form-group textarea,.form-group select{width:100%;padding:10px;border:1px solid var(--border);border-radius:4px;font-size:14px;font-family:inherit;box-sizing:border-box}.form-group textarea{resize:vertical;min-height:100px}.info-box{background:#f0f8ff;border-left:4px solid var(--brand);padding:12px 16px;margin-bottom:16px;border-radius:4px;font-size:14px}.btn{padding:10px 20px;border:none;border-radius:4px;font-size:14px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}.btn-primary{background:var(--brand-petrol);color:#fff}.btn-secondary{background:#f0f0f0;color:var(--text-primary)}.form-footer{display:flex;gap:8px;justify-content:flex-end;margin-top:24px}.msg{padding:12px 16px;border-radius:4px;margin-bottom:16px}.msg-erro{background:#ffebee;color:#c62828;border:1px solid #ffcdd2}.calculo{background:#f5f5f5;padding:12px;border-radius:4px;margin-top:12px;font-size:13px}.ajuda{display:block;margin-top:5px;color:var(--text-secondary);font-size:12px}
+
+/* Fonte: login/modulos/centro_tecnologia/index.php */
+body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: #F6FBFD;
+    }
+
+    .dash-topbar {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      padding: 0 32px;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .dash-topbar img {
+      height: 40px;
+      width: auto;
+    }
+
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .container {
+      flex: 1;
+      padding: 32px;
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 24px;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+    }
+
+    .btn-primary {
+      background: var(--brand-petrol);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--brand-dark);
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background: #f0f0f0;
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: #e0e0e0;
+      color: var(--text-primary);
+    }
+
+    .btn-small {
+      padding: 8px 12px;
+      font-size: 12px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+      transition: all 0.2s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .card h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    .card-footer {
+      display: flex;
+      gap: 10px;
+      margin-top: auto;
+      padding-top: 4px;
+    }
+
+    .card-footer .btn {
+      flex: 1;
+      min-height: 40px;
+      text-align: center;
+    }
+
+    .vazio {
+      text-align: center;
+      padding: 60px 20px;
+      color: var(--text-secondary);
+    }
+
+    .metricas {
+      display: flex;
+      gap: 16px;
+      margin: 14px 0;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .metrica {
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .metrica strong {
+      display: block;
+      color: var(--text-primary);
+      font-size: 15px;
+      margin-top: 3px;
+    }
+
+    .resumo-geral {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(150px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .resumo-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    }
+
+    .resumo-card .rotulo {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+
+    .resumo-card .valor {
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--brand-petrol);
+    }
+
+    .busca-empresas {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 24px;
+    }
+    
+    .lista-titulo {
+    text-align: center;
+    margin: 28px 0 22px;
+}
+
+.lista-titulo h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.lista-titulo p {
+    margin-top: 6px;
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+    .busca-empresas label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      margin-bottom: 7px;
+    }
+
+    .busca-empresas input {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+
+    .busca-empresas input:focus {
+      outline: none;
+      border-color: var(--brand);
+      box-shadow: 0 0 0 3px rgba(0, 120, 215, 0.1);
+    }
+
+    .sem-resultado {
+      display: none;
+      text-align: center;
+      padding: 36px 20px;
+      color: var(--text-secondary);
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    @media (max-width: 900px) {
+      .resumo-geral {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 620px) {
+      .container {
+        padding: 24px 20px;
+      }
+
+      .header {
+        align-items: flex-start;
+        gap: 16px;
+      }
+
+      .card-footer {
+        flex-direction: column;
+      }
+
+      .card-footer .btn {
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .resumo-geral {
+        grid-template-columns: 1fr;
+      }
+    }
+
+/* Fonte: login/modulos/centro_tecnologia/novo_servico.php */
+body { min-height: 100vh; display: flex; flex-direction: column; background: #F6FBFD; }
+    .dash-topbar { background: #fff; border-bottom: 1px solid var(--border); padding: 0 32px; height: 68px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; }
+    .dash-topbar img { height: 40px; width: auto; }
+    .topbar-right { display: flex; align-items: center; gap: 12px; }
+    .container { flex: 1; padding: 32px; max-width: 600px; margin: 0 auto; width: 100%; }
+    h1 { font-size: 28px; font-weight: 700; color: var(--text-primary); margin-bottom: 24px; }
+    .form-card { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 24px; }
+    .form-group { margin-bottom: 16px; }
+    .form-group label { display: block; margin-bottom: 6px; font-weight: 600; color: var(--text-primary); font-size: 14px; }
+    .form-group input, .form-group textarea, .form-group select { width: 100%; padding: 10px; border: 1px solid var(--border); border-radius: 4px; font-size: 14px; font-family: inherit; box-sizing: border-box; }
+    .form-group textarea { resize: vertical; min-height: 100px; }
+    .form-group input:focus, .form-group textarea:focus, .form-group select:focus { outline: none; border-color: var(--brand); box-shadow: 0 0 0 3px rgba(0, 120, 215, 0.1); }
+    .info-box { background: #f0f8ff; border-left: 4px solid var(--brand); padding: 12px 16px; margin-bottom: 16px; border-radius: 4px; font-size: 14px; color: var(--text-primary); }
+    .btn { padding: 10px 20px; border: none; border-radius: 4px; font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.2s; text-decoration: none; display: inline-block; }
+    .btn-primary { background: var(--brand); color: #fff; }
+    .btn-primary:hover { background: var(--brand-dark); }
+    .btn-secondary { background: #f0f0f0; color: var(--text-primary); }
+    .btn-secondary:hover { background: #e0e0e0; }
+    .form-footer { display: flex; gap: 8px; justify-content: flex-end; margin-top: 24px; }
+    .msg { padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; }
+    .msg-erro { background: #ffebee; color: #c62828; border: 1px solid #ffcdd2; }
+    .msg-sucesso { background: #e8f5e9; color: #2e7d32; border: 1px solid #c8e6c9; }
+    .calculo { background: #f5f5f5; padding: 12px; border-radius: 4px; margin-top: 12px; font-size: 13px; }
+    .ajuda { display:block; margin-top:5px; color:var(--text-secondary); font-size:12px; }
+
+/* Fonte: login/modulos/centro_tecnologia/servicos.php */
+body{min-height:100vh;display:flex;flex-direction:column;background:#F6FBFD}.dash-topbar{background:#fff;border-bottom:1px solid var(--border);padding:0 32px;height:68px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100}.dash-topbar img{height:40px;width:auto}.topbar-right{display:flex;align-items:center;gap:12px}.container{flex:1;padding:32px;max-width:1100px;margin:0 auto;width:100%}h1{font-size:28px;font-weight:700;color:var(--text-primary);margin-bottom:24px}.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}.btn{padding:10px 20px;border:none;border-radius:4px;font-size:14px;font-weight:600;cursor:pointer;transition:all .2s;text-decoration:none;display:inline-block}.btn-primary{background:var(--brand);color:#fff}.btn-primary:hover{background:var(--brand-dark)}.btn-registrar-servico{background:#0b5d6b!important;color:#fff!important;border:1px solid #0b5d6b!important;box-shadow:0 2px 5px rgba(0,0,0,.12)}.btn-registrar-servico:hover{background:#084854!important;border-color:#084854!important}.btn-secondary{background:#f0f0f0;color:var(--text-primary)}.btn-secondary:hover{background:#e0e0e0}.btn-small{padding:6px 10px;font-size:12px}.btn-danger{background:#fee2e2;color:#991b1b}.info-box{background:#f0f8ff;border-left:4px solid var(--brand);padding:12px 16px;margin-bottom:16px;border-radius:4px;font-size:14px}.tabela-wrapper{background:#fff;border:1px solid var(--border);border-radius:8px;overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}thead{background:#f8f9fa;border-bottom:1px solid var(--border)}th{padding:12px 16px;text-align:left;font-weight:600;color:var(--text-secondary);text-transform:uppercase;font-size:12px;letter-spacing:.05em}td{padding:12px 16px;border-bottom:1px solid var(--border);color:var(--text-primary);vertical-align:top}tbody tr:hover{background:#f8f9fa}.linha-cancelada{opacity:.65;background:#fff7f7}.totais{background:#f8f9fa;font-weight:600}.vazio{text-align:center;padding:40px;color:var(--text-secondary)}.resumo{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-bottom:24px}.resumo-card{background:#fff;border:1px solid var(--border);border-radius:8px;padding:16px}.resumo-card h3{font-size:12px;font-weight:600;color:var(--text-secondary);text-transform:uppercase;margin-bottom:8px}.resumo-card .valor{font-size:20px;font-weight:700;color:var(--brand)}.search-container{margin-bottom:24px}.search-box{position:relative}.search-box input{width:100%;padding:12px 16px;border:1px solid var(--border);border-radius:4px;font-size:14px;box-sizing:border-box}.search-results{position:absolute;top:100%;left:0;right:0;background:#fff;border:1px solid var(--border);border-top:none;border-radius:0 0 4px 4px;max-height:300px;overflow-y:auto;z-index:10;display:none}.search-result-item{padding:12px 16px;border-bottom:1px solid var(--border);cursor:pointer}.search-result-item:hover{background:#f8f9fa}.search-result-item strong,.search-result-item small{display:block}.filters{background:#fff;border:1px solid var(--border);border-radius:8px;padding:16px;margin-bottom:24px;display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}.filter-group{display:flex;flex-direction:column;gap:4px}.filter-group label{font-size:12px;font-weight:600;color:var(--text-secondary);text-transform:uppercase}.filter-group input,.filter-group select{padding:8px 10px;border:1px solid var(--border);border-radius:4px}.acoes{display:flex;gap:6px;white-space:nowrap}.msg{padding:12px 16px;border-radius:4px;margin-bottom:16px;background:#e8f5e9;color:#2e7d32;border:1px solid #c8e6c9}.status{font-size:12px;font-weight:700;padding:3px 8px;border-radius:999px}.status-a{background:#dcfce7;color:#166534}.status-c{background:#fee2e2;color:#991b1b}@media print{.dash-topbar,.header .btn,.filters,.acoes,.novo-servico{display:none!important}.container{padding:0;max-width:none}.tabela-wrapper{border:none}}
+
+
+/* Utilidades geradas a partir de antigos estilos inline. */
+
+.u-5aefd32f { text-align:center; margin-top:20px; }
+
+.u-45a533ca { background:var(--brand-petrol); color:#fff; border:1px solid var(--brand-petrol); }
+
+.u-6ec9b2c5 { background:var(--brand-petrol); color:#fff; }
+
+.u-cd6f59cf { margin-bottom:16px; font-size:18px; color:var(--text-primary); }
+
+.u-0d5bdd04 { color:#4caf50; }
+
+.u-8b24bb5e { margin-top:16px; }
+
+.u-6b1494b3 { margin-top:24px; text-align:center; }
+
+.pagination-search {
+  display: flex;
+  align-items: end;
+  gap: 12px;
+}
+
+.pagination-search > div {
+  flex: 1;
+}
+
+@media (max-width: 640px) {
+  .pagination-search {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+
+/* Busca do Centro de Tecnologia */
+.busca-empresas .btn-primary { background: var(--brand-primary); color:#fff; border:1px solid var(--brand-primary); }
+.busca-empresas .btn-primary:hover { background:var(--brand-secondary); border-color:var(--brand-secondary); color:#fff; }
+
+/* Contraste consistente dos comandos do Centro de Tecnologia */
+.btn.btn-primary,.btn-registrar-servico,.card-footer .btn-primary{background:#0b5d6b!important;color:#fff!important;border:1px solid #0b5d6b!important}.btn.btn-primary:hover,.btn-registrar-servico:hover,.card-footer .btn-primary:hover{background:#084854!important;color:#fff!important;border-color:#084854!important}.card-footer .btn-secondary,.btn.btn-secondary{color:#263744!important}.card-footer .btn-secondary:hover,.btn.btn-secondary:hover{background:#dfe6ea!important;color:#17232b!important}
+
+.msg.msg-erro,
+.msg-erro {
+  background:#fef2f2 !important;
+  color:#991b1b !important;
+  border:1px solid #fca5a5 !important;
+}
+.msg.msg-sucesso,
+.msg-sucesso {
+  background:#f0fdf4 !important;
+  color:#166534 !important;
+  border:1px solid #86efac !important;
+}

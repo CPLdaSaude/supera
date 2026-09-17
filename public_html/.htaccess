@@ -1,0 +1,5 @@
+RewriteEngine On
+
+RewriteRule ^regimento/?$ /regimento.pdf [L]
+
+RewriteRule ^bv/?$ https://polodasauderp.com.br/aderir/index.php [R=301,L]

@@ -1,0 +1,450 @@
+/* ============================================================
+   MÓDULO: ACESSO
+   CSS extraído sem alteração visual dos arquivos PHP.
+   ============================================================ */
+
+/* Fonte: login/convite.php */
+body {
+      min-height:     100vh;
+      display:        flex;
+      flex-direction: column;
+      background:     linear-gradient(135deg, #fff 0%, #F6FBFD 58%, rgba(35,187,231,.14) 100%);
+    }
+
+    /* ── Topbar ── */
+    .login-topbar {
+      width:           100%;
+      display:         flex;
+      align-items:     center;
+      justify-content: space-between;
+      padding:         20px 32px;
+    }
+
+    .login-topbar img { height: 48px; width: auto; }
+
+    /* ── Centro ── */
+    .login-center {
+      flex:            1;
+      display:         flex;
+      align-items:     center;
+      justify-content: center;
+      padding:         24px 20px 48px;
+    }
+
+    /* ── Card ── */
+    .login-card {
+      background:    #fff;
+      border:        1px solid var(--border);
+      border-radius: var(--r-xl);
+      box-shadow:    var(--shadow-1);
+      padding:       48px 40px 40px;
+      width:         100%;
+      max-width:     460px;
+      animation:     fadeSlideUp 340ms ease both;
+    }
+
+    /* Boas-vindas */
+    .welcome-chip {
+      display:       inline-flex;
+      align-items:   center;
+      gap:           6px;
+      background:    var(--surface-blue);
+      border:        1px solid var(--border);
+      border-radius: var(--r-pill);
+      padding:       5px 14px;
+      font-size:     12px;
+      font-weight:   700;
+      color:         var(--brand-petrol);
+      margin-bottom: 16px;
+    }
+
+    .login-card h1 {
+      font-size:     clamp(20px, 3vw, 26px);
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size:     14px;
+      color:         var(--text-secondary);
+      margin-bottom: 28px;
+      line-height:   1.5;
+    }
+
+    /* Destaque do e-mail */
+    .email-destaque {
+      display:       inline-flex;
+      align-items:   center;
+      gap:           6px;
+      background:    var(--surface);
+      border:        1px solid var(--border);
+      border-radius: var(--r-field);
+      padding:       8px 14px;
+      font-size:     13px;
+      font-weight:   700;
+      color:         var(--brand-petrol);
+      margin-bottom: 24px;
+      word-break:    break-all;
+    }
+
+    /* Campos */
+    .field-group {
+      display:        flex;
+      flex-direction: column;
+      gap:            16px;
+      margin-bottom:  24px;
+    }
+
+    .field-wrap { display: flex; flex-direction: column; gap: 4px; }
+
+    /* Toggle de senha */
+    .pw-wrap            { position: relative; }
+    .pw-wrap input      { padding-right: 44px; }
+
+    .pw-toggle {
+      position:    absolute;
+      right:       14px;
+      top:         50%;
+      transform:   translateY(-50%);
+      background:  none;
+      border:      none;
+      cursor:      pointer;
+      padding:     4px;
+      color:       var(--text-tertiary);
+      display:     flex;
+      align-items: center;
+      font-size:   16px;
+      line-height: 1;
+      font-family: var(--ff);
+    }
+
+    .pw-toggle:hover { color: var(--brand-petrol); }
+
+    /* Medidor de força */
+    .pw-strength {
+      margin-top: 6px;
+      display:    flex;
+      gap:        4px;
+    }
+
+    .pw-strength-bar {
+      flex:          1;
+      height:        3px;
+      border-radius: 99px;
+      background:    var(--border);
+      transition:    background 250ms ease;
+    }
+
+    .pw-strength-bar.weak   { background: #ef4444; }
+    .pw-strength-bar.medium { background: #f59e0b; }
+    .pw-strength-bar.strong { background: #22c55e; }
+
+    .pw-strength-label {
+      font-size:  11px;
+      color:      var(--text-tertiary);
+      margin-top: 4px;
+    }
+
+    .requisitos {
+      font-size:   11px;
+      color:       var(--text-tertiary);
+      margin-top:  5px;
+      line-height: 1.5;
+    }
+
+    /* Erros */
+    .erro-box {
+      background:    #fef2f2;
+      border:        1px solid #fca5a5;
+      border-radius: var(--r-md);
+      padding:       14px 18px;
+      font-size:     13px;
+      color:         #991b1b;
+      margin-bottom: 20px;
+      animation:     fadeSlideUp 300ms ease;
+    }
+
+    .erro-box ul {
+      margin:       8px 0 0;
+      padding-left: 18px;
+    }
+
+    .erro-box ul li { font-size: 13px; }
+
+    /* Confirmação de senha */
+    .conf-err {
+      font-size:  12px;
+      color:      #dc2626;
+      margin-top: 4px;
+      display:    none;
+    }
+
+    .conf-err.visible { display: block; }
+
+    /* Botão full */
+    .btn-full {
+      width:           100%;
+      min-height:      48px;
+      display:         flex;
+      align-items:     center;
+      justify-content: center;
+      gap:             8px;
+    }
+
+    /* Termos */
+    .termos-txt {
+      font-size:   11px;
+      color:       var(--text-tertiary);
+      text-align:  center;
+      margin-top:  14px;
+      line-height: 1.5;
+    }
+
+    /* Sucesso */
+    .sucesso-box { text-align: center; }
+
+    .sucesso-icon {
+      font-size:     52px;
+      display:       block;
+      margin-bottom: 16px;
+      animation:     fadeSlideUp 300ms ease;
+    }
+
+    .sucesso-box h1 { margin-bottom: 10px; }
+
+    .sucesso-box p {
+      color:         var(--text-secondary);
+      margin-bottom: 28px;
+      line-height:   1.5;
+    }
+
+    /* Erro de token */
+    .erro-token-box { text-align: center; }
+
+    .erro-token-box .erro-icon {
+      font-size:     48px;
+      display:       block;
+      margin-bottom: 16px;
+    }
+
+    .erro-token-box h1 { margin-bottom: 10px; font-size: clamp(18px, 2.5vw, 24px); }
+
+    .erro-token-box p {
+      color:         var(--text-secondary);
+      margin-bottom: 28px;
+      font-size:     14px;
+      line-height:   1.5;
+    }
+
+    /* Checklist de requisitos */
+    .req-list {
+      list-style: none;
+      padding:    0;
+      margin:     6px 0 0;
+      display:    flex;
+      flex-direction: column;
+      gap:        4px;
+    }
+
+    .req-list li {
+      font-size:   11px;
+      color:       var(--text-tertiary);
+      display:     flex;
+      align-items: center;
+      gap:         5px;
+      transition:  color 200ms ease;
+    }
+
+    .req-list li.ok   { color: #166534; }
+    .req-list li.fail { color: #dc2626; }
+
+    .req-list li::before {
+      content:    '○';
+      font-size:  10px;
+      flex-shrink: 0;
+    }
+
+    .req-list li.ok::before   { content: '✓'; }
+    .req-list li.fail::before { content: '✗'; }
+
+    @media (max-width: 520px) {
+      .login-topbar { padding: 16px 20px; }
+      .login-card   { padding: 36px 24px 32px; }
+    }
+
+/* Fonte: login/redefinir-senha.php */
+body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(135deg, #fff 0%, #F6FBFD 58%, rgba(35,187,231,.14) 100%);
+    }
+
+    .login-topbar {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 32px;
+    }
+
+    .login-topbar img { height: 48px; width: auto; }
+
+    .login-center {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 20px 48px;
+    }
+
+    .login-card {
+      background:    #fff;
+      border:        1px solid var(--border);
+      border-radius: var(--r-xl);
+      box-shadow:    var(--shadow-1);
+      padding:       48px 40px 40px;
+      width:         100%;
+      max-width:     440px;
+      animation:     fadeSlideUp 340ms ease both;
+    }
+
+    .login-card h1 {
+      font-size:     clamp(20px, 3vw, 26px);
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size:     14px;
+      color:         var(--text-secondary);
+      margin-bottom: 28px;
+    }
+
+    .field-group {
+      display:        flex;
+      flex-direction: column;
+      gap:            16px;
+      margin-bottom:  24px;
+    }
+
+    .field-wrap { display: flex; flex-direction: column; gap: 4px; }
+
+    .pw-wrap    { position: relative; }
+    .pw-wrap input { padding-right: 44px; }
+
+    .pw-toggle {
+      position:   absolute;
+      right:      14px;
+      top:        50%;
+      transform:  translateY(-50%);
+      background: none;
+      border:     none;
+      cursor:     pointer;
+      padding:    4px;
+      color:      var(--text-tertiary);
+      display:    flex;
+      align-items: center;
+      font-size:  16px;
+      line-height: 1;
+    }
+
+    .pw-toggle:hover { color: var(--brand-petrol); }
+
+    /* Força de senha */
+    .pw-strength {
+      margin-top: 6px;
+      display:    flex;
+      gap:        4px;
+    }
+
+    .pw-strength-bar {
+      flex:          1;
+      height:        3px;
+      border-radius: 99px;
+      background:    var(--border);
+      transition:    background 250ms ease;
+    }
+
+    .pw-strength-bar.weak   { background: #ef4444; }
+    .pw-strength-bar.medium { background: #f59e0b; }
+    .pw-strength-bar.strong { background: #22c55e; }
+
+    .pw-strength-label {
+      font-size:  11px;
+      color:      var(--text-tertiary);
+      margin-top: 4px;
+    }
+
+    .requisitos {
+      font-size:   12px;
+      color:       var(--text-tertiary);
+      margin-top:  6px;
+      line-height: 1.5;
+    }
+
+    .btn-full {
+      width:           100%;
+      min-height:      48px;
+      display:         flex;
+      align-items:     center;
+      justify-content: center;
+      gap:             8px;
+    }
+
+    .erro-box {
+      background:    #fef2f2;
+      border:        1px solid #fca5a5;
+      border-radius: var(--r-md);
+      padding:       14px 18px;
+      font-size:     13px;
+      color:         #991b1b;
+      margin-bottom: 24px;
+      animation:     fadeSlideUp 300ms ease;
+    }
+
+    .erro-box ul {
+      margin:     8px 0 0;
+      padding-left: 18px;
+    }
+
+    .erro-box ul li { font-size: 13px; }
+
+    .sucesso-icon {
+      font-size:     48px;
+      display:       block;
+      text-align:    center;
+      margin-bottom: 16px;
+    }
+
+    .sucesso-box {
+      text-align: center;
+    }
+
+    .sucesso-box h1 { margin-bottom: 10px; }
+
+    .sucesso-box p {
+      color:         var(--text-secondary);
+      margin-bottom: 28px;
+    }
+
+    @media (max-width: 520px) {
+      .login-topbar { padding: 16px 20px; }
+      .login-card   { padding: 36px 24px 32px; }
+    }
+
+
+/* Utilidades geradas a partir de antigos estilos inline. */
+
+.u-7ed9e9b9 { font-size:13px; padding:10px 18px; }
+
+.u-97746cbd { display:none; }
+
+/* Erro de confirmação de senha — oculto até a validação. */
+.password-error {
+  margin-top: 8px;
+  padding: 12px 14px;
+  border: 1px solid #fca5a5;
+  border-radius: var(--r-md);
+  background: #fef2f2;
+  color: #991b1b;
+  font-size: 13px;
+}

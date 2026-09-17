@@ -1,0 +1,143 @@
+/* ============================================================
+   MÓDULO: MASTER
+   CSS extraído sem alteração visual dos arquivos PHP.
+   ============================================================ */
+
+/* Fonte: login/modulos/master/index.php */
+body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: #F6FBFD;
+    }
+
+    /* ── Topbar ── */
+    .dash-topbar {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      padding: 0 32px;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .dash-topbar img { height: 40px; width: auto; }
+    .topbar-right { display: flex; align-items: center; gap: 12px; }
+
+    /* ── Conteúdo ── */
+    .page-main {
+      flex: 1;
+      padding: 40px 32px;
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .page-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 32px;
+    }
+    
+    .page-header-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    
+    .btn-voltar {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #fff;
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    
+    .btn-voltar:hover {
+      background: #f8f9fa;
+      color: var(--text-primary);
+      border-color: #ccc;
+    }
+
+    .page-header h1 { font-size: 28px; margin: 0; }
+    .page-header p { color: var(--text-secondary); font-size: 14px; margin-top: 4px; }
+
+    /* ── Grid de Cards ── */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.2s;
+      box-shadow: var(--shadow-1);
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-2);
+      border-color: var(--brand);
+    }
+
+    .card-icon {
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .card-desc {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+
+/* Utilidades geradas a partir de antigos estilos inline. */
+
+.u-251baf38 { font-size:13px; padding:8px 16px; }
+
+.u-b42c3350 { display:flex; align-items:center; gap:8px; }
+
+.u-52b492b5 { margin:0; font-size:24px; }
+
+.master-status-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.master-status-card{display:flex;gap:12px;padding:18px;border:2px solid var(--border);border-radius:var(--r-lg);background:#fff;cursor:pointer}.master-status-card:has(input:checked){border-color:var(--brand-primary);background:var(--surface-blue)}.master-status-card input{width:20px;min-height:20px}.master-status-card strong,.master-status-card small{display:block}.master-status-card small{margin-top:5px;color:var(--text-secondary);font-weight:400}.ct-status{border-left:5px solid #23bbe7}.final-status{border-left:5px solid #22c55e}@media(max-width:760px){.master-status-grid{grid-template-columns:1fr}}
+
+.status-highlight {
+  align-items: flex-start;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--surface-light);
+}
+.status-highlight label { margin: 0; cursor: pointer; }
+.status-highlight small { color: var(--text-secondary); font-weight: 400; }
+.status-ct { border-left: 4px solid var(--brand-primary); }
+.status-documental { border-left: 4px solid #22c55e; }
+
+/* Lista de empresas do Master Cadastro */
+.master-cadastro-page{display:block;max-width:1440px;margin:0 auto;padding:28px 22px}.master-list-panel{background:#fff;border:1px solid var(--border);border-radius:var(--r-lg);padding:22px;margin-bottom:24px;box-shadow:var(--shadow-sm)}.master-list-header{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:18px}.master-list-header h1{margin:0 0 6px}.master-list-header p{margin:0;color:var(--text-secondary)}.master-search-wrap{width:min(420px,100%)}.master-search-wrap label{display:block;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:7px}.master-search-wrap input{width:100%;min-height:44px}.master-company-table table{width:100%}.master-company-table td small{color:var(--text-secondary)}.master-company-table .selected-row{background:var(--surface-blue)}.master-cadastro-page>.page-main{padding:0;max-width:none}.master-cadastro-page .status-badge{white-space:nowrap}@media(max-width:800px){.master-list-header{align-items:stretch;flex-direction:column}.master-search-wrap{width:100%}}

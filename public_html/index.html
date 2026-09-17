@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N7S2NCQ749"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-N7S2NCQ749');
+</script>
+    
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polo da Saúde – Ribeirão Preto</title>
+  <link rel="icon" type="image/png" href="flaticon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800;900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ─── CUSTOM FONTS ───────────────────────────────────────────── */
+    @font-face {
+      font-family: 'Friends';
+      src: url('FRIENDS-BLACK.TTF') format('truetype');
+      font-weight: 900;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    /* ─── RESET & TOKENS ──────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --blue:      #23bbe7;
+      --blue-bright:#26ceff;
+      --blue-dim:  #13677f;
+      --blue-glow: rgba(35, 187, 231, 0.18);
+      --navy:      #093440;
+      --navy-mid:  #0c3f4d;
+      --navy-light:#104a5a;
+      --text:      #dff4fb;
+      --text-muted:#7abecf;
+      --white:     #ffffff;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--navy);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* ─── ANIMATED BACKGROUND ─────────────────────────────────────── */
+    .bg-canvas {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(90px);
+      opacity: 0;
+      animation: blobIn 2s ease forwards;
+    }
+    .blob-1 {
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(38,206,255,0.13) 0%, transparent 70%);
+      top: -150px; left: -100px;
+      animation-delay: 0.3s;
+    }
+    .blob-2 {
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(19,103,127,0.35) 0%, transparent 70%);
+      bottom: 100px; right: -80px;
+      animation-delay: 0.6s;
+    }
+    @keyframes blobIn {
+      to { opacity: 1; }
+    }
+
+    .dots-field {
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(circle, rgba(38,206,255,0.10) 1px, transparent 1px);
+      background-size: 36px 36px;
+      animation: dotsReveal 1.8s ease forwards;
+      opacity: 0;
+    }
+    @keyframes dotsReveal {
+      0%   { opacity: 0; transform: scale(1.04); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    .diagonal-line {
+      position: absolute;
+      top: 0; right: 18%;
+      width: 1px; height: 100%;
+      background: linear-gradient(to bottom,
+        transparent 0%, rgba(38,206,255,0.15) 30%,
+        rgba(19,103,127,0.15) 70%, transparent 100%);
+    }
+
+    /* ─── LAYOUT ──────────────────────────────────────────────────── */
+    .page-wrap {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      display: flex;
+      justify-content: center;
+      padding: 56px 24px 0;
+      opacity: 0;
+      transform: translateY(-28px);
+      animation: slideDown 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.4s forwards;
+    }
+    @keyframes slideDown {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .logo-card {
+      max-width: 320px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .logo-card img {
+      width: 100%;
+      max-width: 260px;
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 4px 28px rgba(38,206,255,0.22));
+      transition: filter 0.3s;
+    }
+    .logo-card img:hover {
+      filter: drop-shadow(0 6px 36px rgba(38,206,255,0.38));
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 64px 24px 80px;
+      max-width: 780px;
+      margin: 0 auto;
+      width: 100%;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(38,206,255,0.10);
+      border: 1px solid rgba(38,206,255,0.28);
+      color: var(--blue-bright);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 7px 18px;
+      border-radius: 100px;
+      margin-bottom: 40px;
+      opacity: 0;
+      animation: fadeUp 0.7s ease 1.0s forwards;
+    }
+    .badge-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--blue);
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50%       { opacity: 0.5; transform: scale(0.7); }
+    }
+
+    h1 {
+      font-family: 'Friends', 'Inter', sans-serif;
+      font-size: clamp(1.7rem, 4.5vw, 2.8rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      color: var(--white);
+      margin-bottom: 24px;
+      max-width: 560px;
+      padding: 0 16px;
+      opacity: 0;
+      animation: fadeUp 0.8s ease 1.2s forwards;
+    }
+    h1 em {
+      font-style: normal;
+      color: var(--blue);
+    }
+
+    .subline {
+      font-size: clamp(1rem, 2.5vw, 1.2rem);
+      font-weight: 300;
+      color: var(--text-muted);
+      line-height: 1.7;
+      max-width: 580px;
+      margin-bottom: 56px;
+      opacity: 0;
+      animation: fadeUp 0.8s ease 1.4s forwards;
+    }
+
+    .divider {
+      width: 48px;
+      height: 2px;
+      background: linear-gradient(to right, var(--blue), transparent);
+      margin: 0 auto 48px;
+      opacity: 0;
+      animation: fadeUp 0.7s ease 1.55s forwards;
+    }
+
+    .content-block {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      max-width: 640px;
+      margin-bottom: 40px;
+      text-align: left;
+    }
+
+    .content-block p {
+      font-size: clamp(0.95rem, 2vw, 1.05rem);
+      line-height: 1.8;
+      color: var(--text-muted);
+      opacity: 0;
+    }
+    .content-block p:nth-child(1) { animation: fadeUp 0.7s ease 1.7s forwards; }
+    .content-block p:nth-child(2) { animation: fadeUp 0.7s ease 1.85s forwards; }
+    .content-block p:nth-child(3) { animation: fadeUp 0.7s ease 2.0s forwards; }
+    .content-block p:nth-child(4) { animation: fadeUp 0.7s ease 2.15s forwards; }
+
+    .content-block p strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    /* CTA Section */
+    .cta-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+      width: 100%;
+    }
+
+    .cta-wrap {
+      opacity: 0;
+      animation: fadeUp 0.8s ease 2.3s forwards;
+    }
+
+    /* Atraso extra para o segundo botão e texto */
+    .delay-extra {
+      animation-delay: 2.45s;
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--blue);
+      color: var(--navy);
+      text-decoration: none;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.02em;
+      padding: 16px 32px;
+      border-radius: 100px;
+      transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+      box-shadow: 0 8px 32px rgba(35,187,231,0.38);
+    }
+    .cta-btn:hover {
+      background: #2dcfef;
+      transform: translateY(-3px);
+      box-shadow: 0 14px 40px rgba(38,206,255,0.5);
+    }
+    .cta-btn:active {
+      transform: translateY(0);
+    }
+
+    .ig-icon {
+      width: 20px; height: 20px;
+      flex-shrink: 0;
+    }
+
+    footer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 32px 24px 40px;
+      border-top: 1px solid rgba(38,206,255,0.10);
+      opacity: 0;
+      animation: fadeUp 0.8s ease 2.7s forwards;
+    }
+
+    .regua-img {
+      max-width: min(100%, 520px);
+      height: auto;
+      display: block;
+      border-radius: 8px;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(22px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      header { padding-top: 40px; }
+      .logo-card { padding: 22px 28px; }
+      main { padding: 48px 20px 64px; }
+      .content-block { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="dots-field"></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="diagonal-line"></div>
+  </div>
+
+  <div class="page-wrap">
+
+    <header>
+      <div class="logo-card">
+        <img src="logo.webp" alt="Polo da Saúde – Ribeirão Preto" />
+      </div>
+    </header>
+
+    <main>
+
+      <div class="badge">
+        <span class="badge-dot"></span>
+        Em reestruturação
+      </div>
+
+      <h1>O futuro da saúde<br/>regional está sendo<br/><em>redesenhado.</em></h1>
+
+      <p class="subline">
+        A rede de 34 municípios da Região Metropolitana de Ribeirão Preto
+        unindo forças pelo desenvolvimento sustentável, inovação e excelência assistencial.
+      </p>
+
+      <div class="divider"></div>
+
+      <div class="content-block">
+        <p>
+          <strong>O Polo da Saúde está em um momento de transformação.</strong> Estamos revisitando nossas
+          bases estratégicas para construir uma estrutura ainda mais sólida e representativa
+          para toda a Cadeia Produtiva Local da Saúde da região.
+        </p>
+        <p>
+          Em breve, apresentaremos novas diretrizes, parcerias inéditas e uma plataforma
+          completa voltada à inovação, gestão e fortalecimento do ecossistema de saúde regional.
+        </p>
+        <p>
+          Estamos estruturando o futuro. <strong>E ele começa aqui.</strong>
+        </p>
+      </div>
+
+      <div class="cta-container">
+        
+        <div class="content-block" style="margin-bottom: 0;">
+          <p class="delay-extra" style="text-align: center; font-size: 0.95rem;">
+            Documentos, editais e publicações oficiais do Polo podem ser acessados em nossa central dedicada:
+          </p>
+        </div>
+        
+        <div class="cta-wrap delay-extra">
+          <a href="https://polodasauderp.com.br/docs/" class="cta-btn">
+            <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+              <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+            Documentos e Publicações
+          </a>
+        </div>
+
+        <div class="content-block" style="margin-bottom: 0; margin-top: 20px;">
+          <p class="delay-extra" style="text-align: center; font-size: 0.9rem; opacity: 0.8;">
+            Acompanhe as novidades em nosso perfil oficial:
+          </p>
+        </div>
+
+        <div class="cta-wrap delay-extra">
+          <a href="https://www.instagram.com/polodasauderp" target="_blank" rel="noopener noreferrer" class="cta-btn">
+            <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+            @polodasauderp
+          </a>
+        </div>
+
+      </div>
+
+    </main>
+
+    <footer>
+      <img src="regua.png" alt="Prefeitura de Ribeirão Preto · SUPERA · USP" class="regua-img" />
+    </footer>
+
+  </div>
+
+</body>
+</html>
